@@ -1,0 +1,12 @@
+# Cau hinh plugin cua lop hoc (ban sao tu may giang vien, da bo API key va
+# lua chon model rieng). Sua file nay trong %USERPROFILE%\.dsh\profiles\web
+# de bat/tat plugin: them  "- id: <ten>"  va  "  disabled: true".
+- id: ui-settings-general
+  name: "@deepseek-ai/dsh-client-ui-settings-general"
+  config:
+    welcomeNoticeVersion: 2026-09-28.1
+- id: agent-preset-registry
+  name: "@deepseek-ai/dsh-agent-preset-registry"
+  config:
+    default: standard
+    selectedDefault: standard
