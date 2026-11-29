@@ -69,11 +69,11 @@ if exist "%PROFILE%\cordis.patch.yml" copy /y "%PROFILE%\cordis.patch.yml" "%PRO
 if exist "%PROFILE%\package.json" copy /y "%PROFILE%\package.json" "%PROFILE%\package.json.bak" >nul
 copy /y "%REPO%\lop-hoc\profile\cordis.patch.yml" "%PROFILE%\cordis.patch.yml" >nul || goto :fail
 copy /y "%REPO%\lop-hoc\profile\package.json" "%PROFILE%\package.json" >nul || goto :fail
-copy /y "%REPO%\lop-hoc\CHAY-DSH.cmd" "%DSH_DIR%\CHAY-DSH.cmd" >nul || goto :fail
+copy /y "%REPO%\lop-hoc\run-dsh.cmd" "%DSH_DIR%\run-dsh.cmd" >nul || goto :fail
 
 echo.
 echo  ===== XONG =====
-echo  Moi lan muon dung, bam dup:  %DSH_DIR%\CHAY-DSH.cmd
+echo  Moi lan muon dung, bam dup:  %DSH_DIR%\run-dsh.cmd
 echo  Trinh duyet se tu mo trang dsh. Lan dau, nhap DeepSeek API key cua ban trong trang do.
 echo.
 pause
